@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>স্বপ্ন বিশ্লেষণকারী - AI Dream Interpreter</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌙 স্বপ্ন বিশ্লেষণকারী (AI)</h1>
+            <p>আপনার স্বপ্ন লিখুন — Grok AI দিয়ে বিজ্ঞান, সংস্কৃতি ও আধ্যাত্মিক দৃষ্টিকোণ থেকে ব্যাখ্যা পান</p>
+        </header>
+
+        <form id="dreamForm">
+            <label for="dreamInput">আপনার স্বপ্নের বিবরণ লিখুন (যত বিস্তারিত তত ভালো):</label>
+            <textarea id="dreamInput" rows="7" placeholder="যেমন: আমি একটা অন্ধকার জঙ্গলে তাড়া খাচ্ছিলাম, হঠাৎ আমার দাঁত পড়ে গেল..."></textarea>
+
+            <label for="languageSelect">বিশ্লেষণের ধরন:</label>
+            <select id="languageSelect">
+                <option value="bangla">বাংলা (সাংস্কৃতিক + মনস্তাত্ত্বিক)</option>
+                <option value="english">English (Psychological)</option>
+                <option value="detailed">খুব বিস্তারিত ব্যাখ্যা (বাংলায়)</option>
+                <option value="spiritual">আধ্যাত্মিক / ঐশ্বরিক দৃষ্টিকোণ</option>
+            </select>
+
+            <button type="submit"><i class="fas fa-cloud-moon"></i> AI দিয়ে বিশ্লেষণ করুন</button>
+        </form>
+
+        <div id="result" class="result"></div>
+    </div>
+
+   <script type="module" src="script.js"></script>
+</body>
+</html>
